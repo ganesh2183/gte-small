@@ -1,6 +1,8 @@
 ---
 tags:
 - mteb
+- sentence-similarity
+- sentence-transformers
 model-index:
 - name: gte-small 
   results:
